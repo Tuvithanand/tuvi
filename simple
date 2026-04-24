@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    float principal, rate, time, interest;
+
+    // Asking for user input
+    printf("Enter the Principal amount: ");
+    scanf("%f", &principal);
+
+    printf("Enter the Rate of interest (in percentage): ");
+    scanf("%f", &rate);
+
+    printf("Enter the Time period (in years): ");
+    scanf("%f", &time);
+
+    // Applying the Simple Interest formula
+    interest = (principal * rate * time) / 100;
+
+    // Displaying the result
+    // %.2f limits the output to 2 decimal places for better readability
+    printf("\nThe calculated Simple Interest is: %.2f\n", interest);
+
+    return 0;
+}
